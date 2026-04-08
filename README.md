@@ -25,3 +25,7 @@ The roadmap for this project includes implementing an AI analysis layer to:
 Identify plateau patterns in lifting data.
 
 Provide automated feedback on volume adjustments based on historical RPE.
+
+Current Status: 1st Stage complete. 
+Logic for 1RM calculation and backend integration is functional. 
+UI is currently in a "wireframe" state to prioritize data integrity and backend performance.
